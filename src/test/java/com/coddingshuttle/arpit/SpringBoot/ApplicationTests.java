@@ -1,15 +1,12 @@
 package com.coddingshuttle.arpit.SpringBoot;
 
-import com.coddingshuttle.arpit.SpringBoot.entities.Product;
+import com.coddingshuttle.arpit.SpringBoot.entities.ProductEntity;
 import com.coddingshuttle.arpit.SpringBoot.repositories.ProductRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
-import org.springframework.data.jpa.repository.Query;
 
 import java.math.BigDecimal;
-import java.util.List;
-import java.util.Optional;
 
 @SpringBootTest
 class ApplicationTests {
@@ -23,7 +20,7 @@ class ApplicationTests {
 	@Test
 	void testRepository(){
 		for (int i = 1; i <= 20; i++) {
-			Product product = Product.builder()
+			ProductEntity product = ProductEntity.builder()
 					.sku("SKU-" + i)
 					.title("Product-" + i)
 					.price(BigDecimal.valueOf(10 + i))

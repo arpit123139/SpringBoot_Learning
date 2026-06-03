@@ -1,17 +1,16 @@
 package com.coddingshuttle.arpit.SpringBoot.controller;
 
-import com.coddingshuttle.arpit.SpringBoot.entities.Product;
+import com.coddingshuttle.arpit.SpringBoot.dto.InventortStatDTO;
+import com.coddingshuttle.arpit.SpringBoot.dto.productDTO;
+import com.coddingshuttle.arpit.SpringBoot.entities.ProductEntity;
 import com.coddingshuttle.arpit.SpringBoot.repositories.ProductRepository;
-import org.aspectj.lang.annotation.DeclareWarning;
-import org.springframework.data.domain.Page;
+import com.coddingshuttle.arpit.SpringBoot.service.ProductService;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RequestParam;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
+import java.math.BigDecimal;
 import java.util.List;
 
 @RestController
@@ -19,25 +18,29 @@ import java.util.List;
 public class ProductController {
 
 
-    private final ProductRepository productRepository;
+    private final ProductService productService;
 
-    public ProductController(ProductRepository productRepository) {
-        this.productRepository = productRepository;
+    public ProductController(ProductService productService) {
+        this.productService = productService;
     }
+
 
     @GetMapping
-    public List<Product> getAllProducts(@RequestParam(defaultValue = "id") String sortBy ,
-                                        @RequestParam(defaultValue = "0") Integer page)
+    public List<productDTO> getAllProducts()
     {
-        Pageable pageable= PageRequest.of(page,5,Sort.by(Sort.Direction.ASC,sortBy));
-
-        //Not a Custom Method
-        return productRepository.findAll(pageable).getContent();
+      return productService.findAll();
     }
-//    @GetMapping("/sort")
-//    public List<Product> getAllProductsSorted(@RequestParam(defaultValue = "id") String sortBy)
-//    {
-////        return productRepository.findBy(Sort.by(Sort.Direction.DESC,sortBy));
-//        return productRepository.findBy(Sort.by(Sort.Direction.DESC,sortBy,"quantity"));
-//    }
+
+    @PutMapping(path = "/{id}/{price}")
+    public int updatePriceById(@PathVariable String id, @PathVariable BigDecimal price)
+    {
+        Long id1=Long.parseLong(id);
+        return productService.updatePriceById(id1,price);
+    }
+
+    @GetMapping("cost")
+    public BigDecimal totalCostProductWise()
+    {
+        return productService.totalInventoryCost().getCost();
+    }
 }
