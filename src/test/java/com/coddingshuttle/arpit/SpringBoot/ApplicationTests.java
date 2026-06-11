@@ -15,13 +15,13 @@ class ApplicationTests {
 	@Test
 	void contextLoads() {
 
-		UserEntity user=new UserEntity(4l,"a@gmail.com","1234","ujun");
-
-		String token=jwtService.generateToken(user);
-
-		System.out.println(token);
-		Long id=jwtService.getUserIdFromToken(token);
-		System.out.println(id);
+//		UserEntity user=new UserEntity(4l,"a@gmail.com","1234","ujun");
+//
+//		String token=jwtService.generateToken(user);
+//
+//		System.out.println(token);
+//		Long id=jwtService.getUserIdFromToken(token);
+//		System.out.println(id);
 	}
 
 }

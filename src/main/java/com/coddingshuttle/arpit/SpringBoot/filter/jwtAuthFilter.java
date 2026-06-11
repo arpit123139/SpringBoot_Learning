@@ -9,6 +9,7 @@ import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
@@ -22,6 +23,7 @@ import java.io.IOException;
 
 @Component
 @RequiredArgsConstructor
+@Slf4j
 public class jwtAuthFilter extends OncePerRequestFilter {
 
     private final JWTService jwtService;
@@ -34,7 +36,7 @@ public class jwtAuthFilter extends OncePerRequestFilter {
     protected void doFilterInternal(HttpServletRequest request, HttpServletResponse response, FilterChain filterChain) throws ServletException, IOException {
 
         try{
-
+            log.info("************************* INSIDE JWT FILTER");
             final String requestTokenHeader=request.getHeader("Authorization");
             if(requestTokenHeader==null || !requestTokenHeader.startsWith("Bearer")){
                 filterChain.doFilter(request,response);
@@ -47,7 +49,7 @@ public class jwtAuthFilter extends OncePerRequestFilter {
             if(userId!=null && SecurityContextHolder.getContext().getAuthentication()==null)
             {
                 UsernamePasswordAuthenticationToken usernamePasswordAuthenticationToken=
-                        new UsernamePasswordAuthenticationToken(user,null,null);
+                        new UsernamePasswordAuthenticationToken(user,null,user.getAuthorities());
 
                 //passing details like user Ip address session id etc.. about the request
                 usernamePasswordAuthenticationToken.setDetails(

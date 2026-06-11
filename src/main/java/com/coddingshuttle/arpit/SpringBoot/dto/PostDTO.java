@@ -1,5 +1,6 @@
 package com.coddingshuttle.arpit.SpringBoot.dto;
 
+import com.coddingshuttle.arpit.SpringBoot.entities.UserEntity;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -17,5 +18,7 @@ public class PostDTO {
 
     private String title;
     private String description;
+
+    private UserDTO user;
 
 }

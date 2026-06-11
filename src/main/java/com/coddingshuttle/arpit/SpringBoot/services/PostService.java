@@ -9,4 +9,8 @@ import java.util.List;
 public interface PostService {
 
     public List<PostDTO> getPost();
+
+    PostDTO getPostbyId(Long id);
+
+    PostDTO createPost(PostDTO postDTO);
 }

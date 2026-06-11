@@ -55,4 +55,11 @@ public class UserService implements UserDetailsService {
     }
 
 
+    public UserEntity findByEmail(String email) {
+        return userRepository.findByEmail(email).orElse(null);
+    }
+
+    public UserEntity save(UserEntity newUser) {
+        return userRepository.save(newUser);
+    }
 }
