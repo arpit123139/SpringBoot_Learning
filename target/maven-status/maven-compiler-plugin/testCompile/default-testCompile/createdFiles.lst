@@ -1,0 +1,4 @@
+com\coddingshuttle\arpit\SpringBoot\controllers\EmployeeControllerIT.class
+com\coddingshuttle\arpit\SpringBoot\repositories\EmployeeRepositoryTest.class
+com\coddingshuttle\arpit\SpringBoot\services\impl\EmployeeServiceImplTest.class
+com\coddingshuttle\arpit\SpringBoot\ApplicationTests.class

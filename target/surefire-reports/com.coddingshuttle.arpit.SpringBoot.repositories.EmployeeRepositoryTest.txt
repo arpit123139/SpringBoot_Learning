@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.coddingshuttle.arpit.SpringBoot.repositories.EmployeeRepositoryTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.933 s -- in com.coddingshuttle.arpit.SpringBoot.repositories.EmployeeRepositoryTest
