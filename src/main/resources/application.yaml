@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: SpringBoot
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: gemma3:latest
+    openai:
+      api-key: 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
+      chat:
+        options:
+          model: gpt-4o-mini
+      embedding:
+        options:
+          model: text-embedding-3-small
+    vectorstore:
+      qdrant:
+        host: 21ce4aa7-21de-46eb-951c-5306137ea9a7.eu-west-2-0.aws.cloud.qdrant.io
+        port: 6334
+        api-key: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3MiOiJtIiwic3ViamVjdCI6ImFwaS1rZXk6ZGQ2ZmQ2MjEtZjFkOS00NjlmLTg4MzUtYzIzYzE0YzhjMjZlIn0.9ZVJyy-Grp0nTsyUAP1fYSRugUlf9tPJPndZRFXX2RE
+        use-tls: true
+        collection-name: SpringAI
+
