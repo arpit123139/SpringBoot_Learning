@@ -8,27 +8,24 @@ import org.springframework.boot.test.context.SpringBootTest;
 public class AIServiceTest {
 
     @Autowired
-    private AIservice aIservice;
-
+    private AdvisorService advisorService;
 
 //    @Test
-//    public void testGetJoke(){
-//        System.out.println( aIservice.getJonke("Dog"));
+//    public void embeddVectoe(){
 //    }
-
-//    @Test
-//    public void getEmbedding(){
-//        var embed=aIservice.getEmbedding("This is a text");
-//        System.out.println( embed.length);
-//        for(float x:embed){
-//            System.out.print(x+" ");
-//        }
 //
+//    @Test
+//    public void ongestDoc(){
+//
+//        ragService.ingestVectorStore();
 //    }
-
     @Test
-    public void embeddVectoe(){
-        aIservice.ingestDataToVectorStore("Hello How are you");
+    public void askAI(){
+
+        System.out.println(advisorService.askAIWithAdvisor("""
+                        How can I connect to discord
+                        """,
+                "123"));
     }
 
 }

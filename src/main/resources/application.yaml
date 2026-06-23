@@ -8,7 +8,7 @@ spring:
         options:
           model: gemma3:latest
     openai:
-      api-key: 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
+      api-key: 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
       chat:
         options:
           model: gpt-4o-mini
@@ -22,4 +22,19 @@ spring:
         api-key: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3MiOiJtIiwic3ViamVjdCI6ImFwaS1rZXk6ZGQ2ZmQ2MjEtZjFkOS00NjlmLTg4MzUtYzIzYzE0YzhjMjZlIn0.9ZVJyy-Grp0nTsyUAP1fYSRugUlf9tPJPndZRFXX2RE
         use-tls: true
         collection-name: SpringAI
+    chat:
+      memory:
+        repository:
+          jdbc:
+            initialize-schema: always
+            table-name: chat_memory
 
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: Akg@1234
+
+logging:
+  level:
+    org.springframework.ai:
+      chat.client: DEBUG
