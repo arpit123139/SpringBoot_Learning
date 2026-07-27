@@ -1,0 +1,265 @@
+14-07-2026 20:44:59.360 [main] [-] INFO  discovery-service-c.e.e.d.DiscoveryServiceApplication.logStarting - Starting DiscoveryServiceApplication using Java 22.0.2 with PID 14912 (C:\Users\akgajya\Desktop\ecommerce\discovery-service\target\classes started by akgajya in C:\Users\akgajya\Desktop\ecommerce)
+14-07-2026 20:44:59.379 [main] [-] INFO  discovery-service-c.e.e.d.DiscoveryServiceApplication.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+14-07-2026 20:45:02.757 [main] [-] INFO  discovery-service-o.s.cloud.context.scope.GenericScope.setSerializationId - BeanFactory id=f188fecb-7aad-3d3a-b1c8-89c18381b3a7
+14-07-2026 20:45:04.055 [main] [-] INFO  discovery-service-o.s.boot.tomcat.TomcatWebServer.initialize - Tomcat initialized with port 8761 (http)
+14-07-2026 20:45:04.122 [main] [-] INFO  discovery-service-o.a.coyote.http11.Http11NioProtocol.log - Initializing ProtocolHandler ["http-nio-8761"]
+14-07-2026 20:45:04.131 [main] [-] INFO  discovery-service-o.a.catalina.core.StandardService.log - Starting service [Tomcat]
+14-07-2026 20:45:04.132 [main] [-] INFO  discovery-service-o.a.catalina.core.StandardEngine.log - Starting Servlet engine: [Apache Tomcat/11.0.22]
+14-07-2026 20:45:04.489 [main] [-] INFO  discovery-service-o.s.b.w.c.s.WebApplicationContextInitializer.prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 4952 ms
+14-07-2026 20:45:07.777 [main] [-] INFO  discovery-service-c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON encoding codec LegacyJacksonJson
+14-07-2026 20:45:07.779 [main] [-] INFO  discovery-service-c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON decoding codec LegacyJacksonJson
+14-07-2026 20:45:08.135 [main] [-] INFO  discovery-service-c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML encoding codec XStreamXml
+14-07-2026 20:45:08.136 [main] [-] INFO  discovery-service-c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML decoding codec XStreamXml
+14-07-2026 20:45:08.523 [main] [-] INFO  discovery-service-o.s.v.b.OptionalValidatorFactoryBean.afterPropertiesSet - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+14-07-2026 20:45:10.454 [main] [-] WARN  discovery-service-o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger.afterPropertiesSet - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+14-07-2026 20:45:10.523 [main] [-] INFO  discovery-service-o.s.c.n.eureka.InstanceInfoFactory.create - Setting initial instance status as: STARTING
+14-07-2026 20:45:10.591 [main] [-] INFO  discovery-service-c.netflix.discovery.DiscoveryClient.<init> - Initializing Eureka in region us-east-1
+14-07-2026 20:45:10.593 [main] [-] INFO  discovery-service-c.netflix.discovery.DiscoveryClient.<init> - Client configured to neither register nor query for data.
+14-07-2026 20:45:10.600 [main] [-] INFO  discovery-service-c.netflix.discovery.DiscoveryClient.<init> - Discovery Client initialized at timestamp 1784042110596 with initial instances count: 0
+14-07-2026 20:45:10.690 [main] [-] INFO  discovery-service-c.n.e.DefaultEurekaServerContext.initialize - Initializing ...
+14-07-2026 20:45:10.694 [main] [-] INFO  discovery-service-c.n.eureka.cluster.PeerEurekaNodes.updatePeerEurekaNodes - Adding new peer nodes [http://localhost:8761/eureka/]
+14-07-2026 20:45:10.970 [main] [-] INFO  discovery-service-c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON encoding codec LegacyJacksonJson
+14-07-2026 20:45:10.970 [main] [-] INFO  discovery-service-c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON decoding codec LegacyJacksonJson
+14-07-2026 20:45:10.972 [main] [-] INFO  discovery-service-c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML encoding codec XStreamXml
+14-07-2026 20:45:10.973 [main] [-] INFO  discovery-service-c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML decoding codec XStreamXml
+14-07-2026 20:45:11.089 [main] [-] INFO  discovery-service-c.n.eureka.cluster.PeerEurekaNodes.start - Replica node URL:  http://localhost:8761/eureka/
+14-07-2026 20:45:11.105 [main] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.initRemoteRegionRegistry - Finished initializing remote region registries. All known remote regions: []
+14-07-2026 20:45:11.106 [main] [-] INFO  discovery-service-c.n.e.DefaultEurekaServerContext.initialize - Initialized
+14-07-2026 20:45:11.125 [main] [-] INFO  discovery-service-o.s.b.a.e.web.EndpointLinksResolver.<init> - Exposing 1 endpoint beneath base path '/actuator'
+14-07-2026 20:45:11.275 [main] [-] INFO  discovery-service-o.s.c.n.e.s.EurekaServiceRegistry.register - Registering application DISCOVERY-SERVICE with eureka with status UP
+14-07-2026 20:45:11.280 [main] [-] INFO  discovery-service-o.a.coyote.http11.Http11NioProtocol.log - Starting ProtocolHandler ["http-nio-8761"]
+14-07-2026 20:45:11.305 [Thread-9] [-] INFO  discovery-service-o.s.c.n.e.s.EurekaServerBootstrap.isAws - isAws returned false
+14-07-2026 20:45:11.305 [Thread-9] [-] INFO  discovery-service-o.s.c.n.e.s.EurekaServerBootstrap.initEurekaServerContext - Initialized server context
+14-07-2026 20:45:11.306 [Thread-9] [-] INFO  discovery-service-c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Got 1 instances from neighboring DS node
+14-07-2026 20:45:11.306 [Thread-9] [-] INFO  discovery-service-c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Renew threshold is: 1
+14-07-2026 20:45:11.306 [Thread-9] [-] INFO  discovery-service-c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Changing status to UP
+14-07-2026 20:45:11.312 [Thread-9] [-] INFO  discovery-service-o.s.c.n.e.s.EurekaServerInitializerConfiguration.lambda$start$0 - Started Eureka Server
+14-07-2026 20:45:11.341 [main] [-] INFO  discovery-service-o.s.boot.tomcat.TomcatWebServer.start - Tomcat started on port 8761 (http) with context path '/'
+14-07-2026 20:45:11.343 [main] [-] INFO  discovery-service-o.s.c.n.e.s.EurekaAutoServiceRegistration.onApplicationEvent - Updating port to 8761
+14-07-2026 20:45:11.378 [main] [-] INFO  discovery-service-c.e.e.d.DiscoveryServiceApplication.logStarted - Started DiscoveryServiceApplication in 14.454 seconds (process running for 17.397)
+14-07-2026 20:46:11.307 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 20:46:18.946 [http-nio-8761-exec-1] [-] INFO  discovery-service-o.a.c.c.C.[Tomcat].[localhost].[/].log - Initializing Spring DispatcherServlet 'dispatcherServlet'
+14-07-2026 20:46:18.947 [http-nio-8761-exec-1] [-] INFO  discovery-service-o.s.web.servlet.DispatcherServlet.initServletBean - Initializing Servlet 'dispatcherServlet'
+14-07-2026 20:46:18.949 [http-nio-8761-exec-1] [-] INFO  discovery-service-o.s.web.servlet.DispatcherServlet.initServletBean - Completed initialization in 2 ms
+14-07-2026 20:46:19.512 [http-nio-8761-exec-2] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance CONFIGSERVER/192.168.233.1:configServer:8888 with status UP (replication=false)
+14-07-2026 20:46:20.207 [http-nio-8761-exec-3] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance CONFIGSERVER/192.168.233.1:configServer:8888 with status UP (replication=true)
+14-07-2026 20:47:11.308 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 1ms
+14-07-2026 20:48:11.309 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 20:49:11.316 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 6ms
+14-07-2026 20:50:11.326 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 10ms
+14-07-2026 20:51:11.329 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 3ms
+14-07-2026 20:52:11.329 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 20:53:11.330 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 20:54:11.336 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 5ms
+14-07-2026 20:55:11.336 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 20:56:11.337 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 20:57:11.340 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 2ms
+14-07-2026 20:57:22.701 [http-nio-8761-exec-7] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance CONFIGSERVER/192.168.233.1:configServer:8888 with status DOWN (replication=false)
+14-07-2026 20:57:23.218 [http-nio-8761-exec-1] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance CONFIGSERVER/192.168.233.1:configServer:8888 with status DOWN (replication=true)
+14-07-2026 20:57:25.736 [http-nio-8761-exec-2] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.internalCancel - Cancelled instance CONFIGSERVER/192.168.233.1:configServer:8888 (replication=false)
+14-07-2026 20:57:26.250 [http-nio-8761-exec-5] [-] WARN  discovery-service-c.n.e.r.AbstractInstanceRegistry.internalCancel - DS: Registry: cancel failed because Lease is not registered for: CONFIGSERVER/192.168.233.1:configServer:8888
+14-07-2026 20:57:26.251 [http-nio-8761-exec-5] [-] INFO  discovery-service-c.n.e.resources.InstanceResource.cancelLease - Not Found (Cancel): CONFIGSERVER - 192.168.233.1:configServer:8888
+14-07-2026 20:57:26.254 [TaskBatchingWorker-target_localhost-11] [-] WARN  discovery-service-c.n.eureka.cluster.ReplicationTask.handleFailure - The replication of task CONFIGSERVER/192.168.233.1:configServer:8888:Cancel@localhost failed with response code 404
+14-07-2026 20:57:26.255 [TaskBatchingWorker-target_localhost-11] [-] WARN  discovery-service-c.n.eureka.cluster.PeerEurekaNode.handleFailure - CONFIGSERVER/192.168.233.1:configServer:8888:Cancel@localhost: missing entry.
+14-07-2026 20:57:41.595 [http-nio-8761-exec-6] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance CONFIGSERVER/192.168.233.1:configServer:8888 with status UP (replication=false)
+14-07-2026 20:57:42.110 [http-nio-8761-exec-9] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance CONFIGSERVER/192.168.233.1:configServer:8888 with status UP (replication=true)
+14-07-2026 20:58:11.340 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 20:59:11.341 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 21:00:11.105 [ReplicaAwareInstanceRegistry - RenewalThresholdUpdater] [-] INFO  discovery-service-c.n.e.r.PeerAwareInstanceRegistryImpl.updateRenewalThreshold - Current renewal threshold is : 3
+14-07-2026 21:00:11.341 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 21:00:11.590 [http-nio-8761-exec-1] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance CONFIGSERVER/192.168.233.1:configServer:8888 with status DOWN (replication=false)
+14-07-2026 21:00:12.104 [http-nio-8761-exec-4] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance CONFIGSERVER/192.168.233.1:configServer:8888 with status DOWN (replication=true)
+14-07-2026 21:00:14.621 [http-nio-8761-exec-5] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.internalCancel - Cancelled instance CONFIGSERVER/192.168.233.1:configServer:8888 (replication=false)
+14-07-2026 21:00:15.135 [http-nio-8761-exec-9] [-] WARN  discovery-service-c.n.e.r.AbstractInstanceRegistry.internalCancel - DS: Registry: cancel failed because Lease is not registered for: CONFIGSERVER/192.168.233.1:configServer:8888
+14-07-2026 21:00:15.136 [http-nio-8761-exec-9] [-] INFO  discovery-service-c.n.e.resources.InstanceResource.cancelLease - Not Found (Cancel): CONFIGSERVER - 192.168.233.1:configServer:8888
+14-07-2026 21:00:15.139 [TaskBatchingWorker-target_localhost-2] [-] WARN  discovery-service-c.n.eureka.cluster.ReplicationTask.handleFailure - The replication of task CONFIGSERVER/192.168.233.1:configServer:8888:Cancel@localhost failed with response code 404
+14-07-2026 21:00:15.140 [TaskBatchingWorker-target_localhost-2] [-] WARN  discovery-service-c.n.eureka.cluster.PeerEurekaNode.handleFailure - CONFIGSERVER/192.168.233.1:configServer:8888:Cancel@localhost: missing entry.
+14-07-2026 21:00:34.691 [http-nio-8761-exec-7] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance CONFIGSERVER/localhost:configServer:8888 with status UP (replication=false)
+14-07-2026 21:00:35.206 [http-nio-8761-exec-1] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance CONFIGSERVER/localhost:configServer:8888 with status UP (replication=true)
+14-07-2026 21:01:11.342 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 21:02:11.342 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 21:03:11.343 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 21:04:11.343 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 21:05:11.347 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 5ms
+14-07-2026 21:06:04.209 [http-nio-8761-exec-2] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance CONFIGSERVER/localhost:configServer:8888 with status DOWN (replication=false)
+14-07-2026 21:06:04.717 [http-nio-8761-exec-3] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance CONFIGSERVER/localhost:configServer:8888 with status DOWN (replication=true)
+14-07-2026 21:06:07.240 [http-nio-8761-exec-6] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.internalCancel - Cancelled instance CONFIGSERVER/localhost:configServer:8888 (replication=false)
+14-07-2026 21:06:07.756 [http-nio-8761-exec-7] [-] WARN  discovery-service-c.n.e.r.AbstractInstanceRegistry.internalCancel - DS: Registry: cancel failed because Lease is not registered for: CONFIGSERVER/localhost:configServer:8888
+14-07-2026 21:06:07.757 [http-nio-8761-exec-7] [-] INFO  discovery-service-c.n.e.resources.InstanceResource.cancelLease - Not Found (Cancel): CONFIGSERVER - localhost:configServer:8888
+14-07-2026 21:06:07.762 [TaskBatchingWorker-target_localhost-11] [-] WARN  discovery-service-c.n.eureka.cluster.ReplicationTask.handleFailure - The replication of task CONFIGSERVER/localhost:configServer:8888:Cancel@localhost failed with response code 404
+14-07-2026 21:06:07.764 [TaskBatchingWorker-target_localhost-11] [-] WARN  discovery-service-c.n.eureka.cluster.PeerEurekaNode.handleFailure - CONFIGSERVER/localhost:configServer:8888:Cancel@localhost: missing entry.
+14-07-2026 21:06:11.356 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 7ms
+14-07-2026 21:06:18.311 [http-nio-8761-exec-2] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance CONFIGSERVER/192.168.233.1:configServer:8888 with status UP (replication=false)
+14-07-2026 21:06:18.816 [http-nio-8761-exec-3] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance CONFIGSERVER/192.168.233.1:configServer:8888 with status UP (replication=true)
+14-07-2026 21:07:05.246 [http-nio-8761-exec-10] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance INVENTORY-SERVICE/192.168.233.1:inventory-service:9010 with status UP (replication=false)
+14-07-2026 21:07:05.761 [http-nio-8761-exec-7] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance INVENTORY-SERVICE/192.168.233.1:inventory-service:9010 with status UP (replication=true)
+14-07-2026 21:07:11.356 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 21:07:36.919 [http-nio-8761-exec-9] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance ORDER-SERVICE/192.168.233.1:order-service:9020 with status UP (replication=false)
+14-07-2026 21:07:37.431 [http-nio-8761-exec-10] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance ORDER-SERVICE/192.168.233.1:order-service:9020 with status UP (replication=true)
+14-07-2026 21:08:11.357 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 21:09:11.358 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 21:10:11.358 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 21:11:09.514 [SpringApplicationShutdownHook] [-] INFO  discovery-service-o.s.c.n.e.s.EurekaServiceRegistry.deregister - Unregistering application DISCOVERY-SERVICE with eureka with status DOWN
+14-07-2026 21:11:09.518 [SpringApplicationShutdownHook] [-] INFO  discovery-service-o.s.boot.tomcat.GracefulShutdown.shutDownGracefully - Commencing graceful shutdown. Waiting for active requests to complete
+14-07-2026 21:11:09.528 [tomcat-shutdown] [-] INFO  discovery-service-o.s.boot.tomcat.GracefulShutdown.doShutdown - Graceful shutdown complete
+14-07-2026 21:11:09.532 [SpringApplicationShutdownHook] [-] INFO  discovery-service-o.s.c.n.e.s.EurekaServerBootstrap.contextDestroyed - Shutting down Eureka Server..
+14-07-2026 21:11:09.532 [SpringApplicationShutdownHook] [-] INFO  discovery-service-c.n.e.DefaultEurekaServerContext.shutdown - Shutting down ...
+14-07-2026 21:11:09.534 [Eureka-Jersey3Client-Conn-Cleaner2] [-] ERROR discovery-service-c.n.d.s.t.j.EurekaJersey3ClientImpl.run - Cannot clean connections
+java.lang.IllegalStateException: Client instance has been closed.
+	at org.glassfish.jersey.internal.guava.Preconditions.checkState(Preconditions.java:169)
+	at org.glassfish.jersey.client.JerseyClient.checkNotClosed(JerseyClient.java:248)
+	at org.glassfish.jersey.client.JerseyClient.getConfiguration(JerseyClient.java:363)
+	at org.glassfish.jersey.client.JerseyClient.getConfiguration(JerseyClient.java:54)
+	at com.netflix.discovery.shared.transport.jersey3.EurekaJersey3ClientImpl$ConnectionCleanerTask.run(EurekaJersey3ClientImpl.java:338)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1570)
+14-07-2026 21:11:09.538 [SpringApplicationShutdownHook] [-] INFO  discovery-service-c.n.e.DefaultEurekaServerContext.shutdown - Shut down
+14-07-2026 21:11:09.539 [SpringApplicationShutdownHook] [-] INFO  discovery-service-o.s.c.n.e.s.EurekaServerBootstrap.contextDestroyed - Eureka Service is now shutdown...
+14-07-2026 21:11:09.539 [SpringApplicationShutdownHook] [-] INFO  discovery-service-c.n.e.DefaultEurekaServerContext.shutdown - Shutting down ...
+14-07-2026 21:11:09.540 [SpringApplicationShutdownHook] [-] INFO  discovery-service-c.n.e.DefaultEurekaServerContext.shutdown - Shut down
+14-07-2026 21:11:09.544 [SpringApplicationShutdownHook] [-] INFO  discovery-service-c.netflix.discovery.DiscoveryClient.shutdown - Shutting down DiscoveryClient ...
+14-07-2026 21:11:09.544 [SpringApplicationShutdownHook] [-] INFO  discovery-service-c.netflix.discovery.DiscoveryClient.shutdown - Completed shut down of DiscoveryClient
+14-07-2026 22:37:55.898 [main] [-] INFO  discovery-service-c.e.e.d.DiscoveryServiceApplication.logStarting - Starting DiscoveryServiceApplication using Java 22.0.2 with PID 30748 (C:\Users\akgajya\Desktop\ecommerce\discovery-service\target\classes started by akgajya in C:\Users\akgajya\Desktop\ecommerce)
+14-07-2026 22:37:55.905 [main] [-] INFO  discovery-service-c.e.e.d.DiscoveryServiceApplication.logStartupProfileInfo - No active profile set, falling back to 1 default profile: "default"
+14-07-2026 22:37:57.861 [main] [-] INFO  discovery-service-o.s.cloud.context.scope.GenericScope.setSerializationId - BeanFactory id=f188fecb-7aad-3d3a-b1c8-89c18381b3a7
+14-07-2026 22:37:58.687 [main] [-] INFO  discovery-service-o.s.boot.tomcat.TomcatWebServer.initialize - Tomcat initialized with port 8761 (http)
+14-07-2026 22:37:58.748 [main] [-] INFO  discovery-service-o.a.coyote.http11.Http11NioProtocol.log - Initializing ProtocolHandler ["http-nio-8761"]
+14-07-2026 22:37:58.751 [main] [-] INFO  discovery-service-o.a.catalina.core.StandardService.log - Starting service [Tomcat]
+14-07-2026 22:37:58.752 [main] [-] INFO  discovery-service-o.a.catalina.core.StandardEngine.log - Starting Servlet engine: [Apache Tomcat/11.0.22]
+14-07-2026 22:37:58.946 [main] [-] INFO  discovery-service-o.s.b.w.c.s.WebApplicationContextInitializer.prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 2926 ms
+14-07-2026 22:38:00.807 [main] [-] INFO  discovery-service-c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON encoding codec LegacyJacksonJson
+14-07-2026 22:38:00.808 [main] [-] INFO  discovery-service-c.n.d.p.DiscoveryJerseyProvider.<init> - Using JSON decoding codec LegacyJacksonJson
+14-07-2026 22:38:01.034 [main] [-] INFO  discovery-service-c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML encoding codec XStreamXml
+14-07-2026 22:38:01.034 [main] [-] INFO  discovery-service-c.n.d.p.DiscoveryJerseyProvider.<init> - Using XML decoding codec XStreamXml
+14-07-2026 22:38:01.270 [main] [-] INFO  discovery-service-o.s.v.b.OptionalValidatorFactoryBean.afterPropertiesSet - Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+14-07-2026 22:38:02.881 [main] [-] INFO  discovery-service-o.s.cloud.commons.util.InetUtils.convertAddress - Cannot determine local hostname
+14-07-2026 22:38:04.318 [main] [-] INFO  discovery-service-o.s.cloud.commons.util.InetUtils.convertAddress - Cannot determine local hostname
+14-07-2026 22:38:04.378 [main] [-] WARN  discovery-service-o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger.afterPropertiesSet - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+14-07-2026 22:38:04.420 [main] [-] INFO  discovery-service-o.s.c.n.eureka.InstanceInfoFactory.create - Setting initial instance status as: STARTING
+14-07-2026 22:38:04.454 [main] [-] INFO  discovery-service-c.netflix.discovery.DiscoveryClient.<init> - Initializing Eureka in region us-east-1
+14-07-2026 22:38:04.454 [main] [-] INFO  discovery-service-c.netflix.discovery.DiscoveryClient.<init> - Client configured to neither register nor query for data.
+14-07-2026 22:38:04.456 [main] [-] INFO  discovery-service-c.netflix.discovery.DiscoveryClient.<init> - Discovery Client initialized at timestamp 1784048884455 with initial instances count: 0
+14-07-2026 22:38:04.504 [main] [-] INFO  discovery-service-c.n.e.DefaultEurekaServerContext.initialize - Initializing ...
+14-07-2026 22:38:04.506 [main] [-] WARN  discovery-service-c.n.eureka.cluster.PeerEurekaNodes.updatePeerEurekaNodes - The replica size seems to be empty. Check the route 53 DNS Registry
+14-07-2026 22:38:04.517 [main] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.initRemoteRegionRegistry - Finished initializing remote region registries. All known remote regions: []
+14-07-2026 22:38:04.517 [main] [-] INFO  discovery-service-c.n.e.DefaultEurekaServerContext.initialize - Initialized
+14-07-2026 22:38:04.537 [main] [-] INFO  discovery-service-o.s.b.a.e.web.EndpointLinksResolver.<init> - Exposing 1 endpoint beneath base path '/actuator'
+14-07-2026 22:38:04.635 [main] [-] INFO  discovery-service-o.s.c.n.e.s.EurekaServiceRegistry.register - Registering application DISCOVERY-SERVICE with eureka with status UP
+14-07-2026 22:38:04.639 [main] [-] INFO  discovery-service-o.a.coyote.http11.Http11NioProtocol.log - Starting ProtocolHandler ["http-nio-8761"]
+14-07-2026 22:38:04.658 [Thread-10] [-] INFO  discovery-service-o.s.c.n.e.s.EurekaServerBootstrap.isAws - isAws returned false
+14-07-2026 22:38:04.660 [Thread-10] [-] INFO  discovery-service-o.s.c.n.e.s.EurekaServerBootstrap.initEurekaServerContext - Initialized server context
+14-07-2026 22:38:04.660 [Thread-10] [-] INFO  discovery-service-c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Got 1 instances from neighboring DS node
+14-07-2026 22:38:04.660 [Thread-10] [-] INFO  discovery-service-c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Renew threshold is: 1
+14-07-2026 22:38:04.661 [Thread-10] [-] INFO  discovery-service-c.n.e.r.PeerAwareInstanceRegistryImpl.openForTraffic - Changing status to UP
+14-07-2026 22:38:04.665 [Thread-10] [-] INFO  discovery-service-o.s.c.n.e.s.EurekaServerInitializerConfiguration.lambda$start$0 - Started Eureka Server
+14-07-2026 22:38:04.694 [main] [-] INFO  discovery-service-o.s.boot.tomcat.TomcatWebServer.start - Tomcat started on port 8761 (http) with context path '/'
+14-07-2026 22:38:04.696 [main] [-] INFO  discovery-service-o.s.c.n.e.s.EurekaAutoServiceRegistration.onApplicationEvent - Updating port to 8761
+14-07-2026 22:38:05.385 [main] [-] INFO  discovery-service-c.e.e.d.DiscoveryServiceApplication.logStarted - Started DiscoveryServiceApplication in 11.741 seconds (process running for 12.766)
+14-07-2026 22:38:47.853 [http-nio-8761-exec-1] [-] INFO  discovery-service-o.a.c.c.C.[Tomcat].[localhost].[/].log - Initializing Spring DispatcherServlet 'dispatcherServlet'
+14-07-2026 22:38:47.854 [http-nio-8761-exec-1] [-] INFO  discovery-service-o.s.web.servlet.DispatcherServlet.initServletBean - Initializing Servlet 'dispatcherServlet'
+14-07-2026 22:38:47.856 [http-nio-8761-exec-1] [-] INFO  discovery-service-o.s.web.servlet.DispatcherServlet.initServletBean - Completed initialization in 1 ms
+14-07-2026 22:38:48.441 [http-nio-8761-exec-2] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance CONFIGSERVER/localhost:configServer:8888 with status UP (replication=false)
+14-07-2026 22:39:04.662 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 22:39:52.931 [http-nio-8761-exec-8] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance INVENTORY-SERVICE/192.168.233.1:inventory-service:9010 with status UP (replication=false)
+14-07-2026 22:40:03.186 [http-nio-8761-exec-10] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance ORDER-SERVICE/192.168.233.1:order-service:9020 with status UP (replication=false)
+14-07-2026 22:40:04.663 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 22:40:46.156 [http-nio-8761-exec-8] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance API-GATEWAY/localhost:api-gateway with status UP (replication=false)
+14-07-2026 22:41:04.663 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 22:42:04.664 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 22:42:33.525 [http-nio-8761-exec-9] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance ORDER-SERVICE/192.168.233.1:order-service:9020 with status DOWN (replication=false)
+14-07-2026 22:42:37.681 [http-nio-8761-exec-10] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.internalCancel - Cancelled instance ORDER-SERVICE/192.168.233.1:order-service:9020 (replication=false)
+14-07-2026 22:43:04.087 [http-nio-8761-exec-10] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance ORDER-SERVICE/localhost:order-service:9020 with status UP (replication=false)
+14-07-2026 22:43:04.665 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 1ms
+14-07-2026 22:44:04.665 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 22:45:04.666 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 22:46:04.666 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 22:47:04.667 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 22:48:04.513 [Eureka-PeerNodesUpdater] [-] WARN  discovery-service-c.n.eureka.cluster.PeerEurekaNodes.updatePeerEurekaNodes - The replica size seems to be empty. Check the route 53 DNS Registry
+14-07-2026 22:48:04.668 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 22:49:04.669 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 1ms
+14-07-2026 22:50:04.670 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 22:51:04.674 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 4ms
+14-07-2026 22:52:04.678 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 3ms
+14-07-2026 22:53:04.517 [ReplicaAwareInstanceRegistry - RenewalThresholdUpdater] [-] INFO  discovery-service-c.n.e.r.PeerAwareInstanceRegistryImpl.updateRenewalThreshold - Current renewal threshold is : 8
+14-07-2026 22:53:04.685 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 7ms
+14-07-2026 22:54:04.687 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 2ms
+14-07-2026 22:55:04.700 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 12ms
+14-07-2026 22:56:04.708 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 8ms
+14-07-2026 22:57:04.715 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 7ms
+14-07-2026 22:58:04.527 [Eureka-PeerNodesUpdater] [-] WARN  discovery-service-c.n.eureka.cluster.PeerEurekaNodes.updatePeerEurekaNodes - The replica size seems to be empty. Check the route 53 DNS Registry
+14-07-2026 22:58:04.717 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 1ms
+14-07-2026 22:59:04.731 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 13ms
+14-07-2026 23:00:04.731 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 23:01:04.742 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 11ms
+14-07-2026 23:02:04.745 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 3ms
+14-07-2026 23:03:04.746 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 23:04:04.747 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 23:05:04.748 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 1ms
+14-07-2026 23:06:04.756 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 8ms
+14-07-2026 23:07:04.760 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 4ms
+14-07-2026 23:08:04.524 [ReplicaAwareInstanceRegistry - RenewalThresholdUpdater] [-] INFO  discovery-service-c.n.e.r.PeerAwareInstanceRegistryImpl.updateRenewalThreshold - Current renewal threshold is : 8
+14-07-2026 23:08:04.539 [Eureka-PeerNodesUpdater] [-] WARN  discovery-service-c.n.eureka.cluster.PeerEurekaNodes.updatePeerEurekaNodes - The replica size seems to be empty. Check the route 53 DNS Registry
+14-07-2026 23:08:04.774 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 14ms
+14-07-2026 23:09:04.776 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 1ms
+14-07-2026 23:10:04.791 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 14ms
+14-07-2026 23:11:04.810 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 19ms
+14-07-2026 23:12:04.813 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 2ms
+14-07-2026 23:13:04.815 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 1ms
+14-07-2026 23:14:04.827 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 12ms
+14-07-2026 23:15:04.828 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 1ms
+14-07-2026 23:16:04.831 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 3ms
+14-07-2026 23:17:04.838 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 6ms
+14-07-2026 23:18:04.554 [Eureka-PeerNodesUpdater] [-] WARN  discovery-service-c.n.eureka.cluster.PeerEurekaNodes.updatePeerEurekaNodes - The replica size seems to be empty. Check the route 53 DNS Registry
+14-07-2026 23:18:04.853 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 14ms
+14-07-2026 23:19:04.860 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 7ms
+14-07-2026 23:20:04.873 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 12ms
+14-07-2026 23:21:04.881 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 7ms
+14-07-2026 23:22:04.883 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 1ms
+14-07-2026 23:23:04.527 [ReplicaAwareInstanceRegistry - RenewalThresholdUpdater] [-] INFO  discovery-service-c.n.e.r.PeerAwareInstanceRegistryImpl.updateRenewalThreshold - Current renewal threshold is : 8
+14-07-2026 23:23:04.887 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 4ms
+14-07-2026 23:24:04.888 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 1ms
+14-07-2026 23:25:04.891 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 2ms
+14-07-2026 23:26:04.905 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 13ms
+14-07-2026 23:27:04.919 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 13ms
+14-07-2026 23:28:04.559 [Eureka-PeerNodesUpdater] [-] WARN  discovery-service-c.n.eureka.cluster.PeerEurekaNodes.updatePeerEurekaNodes - The replica size seems to be empty. Check the route 53 DNS Registry
+14-07-2026 23:28:04.932 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 13ms
+14-07-2026 23:29:04.936 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 3ms
+14-07-2026 23:30:04.939 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 2ms
+14-07-2026 23:31:04.945 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 5ms
+14-07-2026 23:32:04.955 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 9ms
+14-07-2026 23:33:04.955 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 23:34:04.968 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 13ms
+14-07-2026 23:35:04.975 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 6ms
+14-07-2026 23:36:04.979 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 3ms
+14-07-2026 23:37:04.987 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 8ms
+14-07-2026 23:38:04.538 [ReplicaAwareInstanceRegistry - RenewalThresholdUpdater] [-] INFO  discovery-service-c.n.e.r.PeerAwareInstanceRegistryImpl.updateRenewalThreshold - Current renewal threshold is : 8
+14-07-2026 23:38:04.568 [Eureka-PeerNodesUpdater] [-] WARN  discovery-service-c.n.eureka.cluster.PeerEurekaNodes.updatePeerEurekaNodes - The replica size seems to be empty. Check the route 53 DNS Registry
+14-07-2026 23:38:04.997 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 9ms
+14-07-2026 23:39:04.998 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 23:40:05.007 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 9ms
+14-07-2026 23:41:05.009 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 1ms
+14-07-2026 23:42:05.012 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 2ms
+14-07-2026 23:43:05.020 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 7ms
+14-07-2026 23:44:05.030 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 9ms
+14-07-2026 23:45:05.040 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 11ms
+14-07-2026 23:46:05.049 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 8ms
+14-07-2026 23:47:05.060 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 11ms
+14-07-2026 23:48:04.577 [Eureka-PeerNodesUpdater] [-] WARN  discovery-service-c.n.eureka.cluster.PeerEurekaNodes.updatePeerEurekaNodes - The replica size seems to be empty. Check the route 53 DNS Registry
+14-07-2026 23:48:05.066 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 5ms
+14-07-2026 23:49:05.088 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 21ms
+14-07-2026 23:50:05.103 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 14ms
+14-07-2026 23:51:05.109 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 6ms
+14-07-2026 23:52:05.111 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 1ms
+14-07-2026 23:53:04.538 [ReplicaAwareInstanceRegistry - RenewalThresholdUpdater] [-] INFO  discovery-service-c.n.e.r.PeerAwareInstanceRegistryImpl.updateRenewalThreshold - Current renewal threshold is : 8
+14-07-2026 23:53:05.119 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 8ms
+14-07-2026 23:54:05.134 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 14ms
+14-07-2026 23:55:05.141 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 7ms
+14-07-2026 23:56:05.141 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 23:57:05.151 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 10ms
+14-07-2026 23:58:04.591 [Eureka-PeerNodesUpdater] [-] WARN  discovery-service-c.n.eureka.cluster.PeerEurekaNodes.updatePeerEurekaNodes - The replica size seems to be empty. Check the route 53 DNS Registry
+14-07-2026 23:58:05.152 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+14-07-2026 23:59:05.163 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 11ms

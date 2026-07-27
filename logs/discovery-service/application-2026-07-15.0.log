@@ -1,0 +1,34 @@
+15-07-2026 00:00:05.173 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 9ms
+15-07-2026 00:01:05.188 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 14ms
+15-07-2026 00:02:05.189 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 1ms
+15-07-2026 00:03:05.205 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 16ms
+15-07-2026 00:04:05.212 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 6ms
+15-07-2026 00:05:05.222 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 9ms
+15-07-2026 00:06:05.237 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 14ms
+15-07-2026 00:07:05.238 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 1ms
+15-07-2026 00:08:04.550 [ReplicaAwareInstanceRegistry - RenewalThresholdUpdater] [-] INFO  discovery-service-c.n.e.r.PeerAwareInstanceRegistryImpl.updateRenewalThreshold - Current renewal threshold is : 8
+15-07-2026 00:08:04.598 [Eureka-PeerNodesUpdater] [-] WARN  discovery-service-c.n.eureka.cluster.PeerEurekaNodes.updatePeerEurekaNodes - The replica size seems to be empty. Check the route 53 DNS Registry
+15-07-2026 00:08:05.254 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 15ms
+15-07-2026 00:09:05.254 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 0ms
+15-07-2026 00:10:05.261 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 7ms
+15-07-2026 00:11:05.276 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 14ms
+15-07-2026 00:12:05.283 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 6ms
+15-07-2026 00:13:05.285 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 2ms
+15-07-2026 00:14:05.298 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 12ms
+15-07-2026 00:15:05.311 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 12ms
+15-07-2026 00:16:05.324 [Eureka-EvictionTimer] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.run - Running the evict task with compensationTime 13ms
+15-07-2026 00:16:14.402 [SpringApplicationShutdownHook] [-] INFO  discovery-service-o.s.c.n.e.s.EurekaServiceRegistry.deregister - Unregistering application DISCOVERY-SERVICE with eureka with status DOWN
+15-07-2026 00:16:14.422 [http-nio-8761-exec-3] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance API-GATEWAY/localhost:api-gateway with status DOWN (replication=false)
+15-07-2026 00:16:14.453 [http-nio-8761-exec-4] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance CONFIGSERVER/localhost:configServer:8888 with status DOWN (replication=false)
+15-07-2026 00:16:14.469 [http-nio-8761-exec-2] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance ORDER-SERVICE/localhost:order-service:9020 with status DOWN (replication=false)
+15-07-2026 00:16:14.485 [http-nio-8761-exec-7] [-] INFO  discovery-service-c.n.e.r.AbstractInstanceRegistry.register - Registered instance INVENTORY-SERVICE/192.168.233.1:inventory-service:9010 with status DOWN (replication=false)
+15-07-2026 00:16:14.488 [SpringApplicationShutdownHook] [-] INFO  discovery-service-o.s.boot.tomcat.GracefulShutdown.shutDownGracefully - Commencing graceful shutdown. Waiting for active requests to complete
+15-07-2026 00:16:14.525 [tomcat-shutdown] [-] INFO  discovery-service-o.s.boot.tomcat.GracefulShutdown.doShutdown - Graceful shutdown complete
+15-07-2026 00:16:14.539 [SpringApplicationShutdownHook] [-] INFO  discovery-service-o.s.c.n.e.s.EurekaServerBootstrap.contextDestroyed - Shutting down Eureka Server..
+15-07-2026 00:16:14.540 [SpringApplicationShutdownHook] [-] INFO  discovery-service-c.n.e.DefaultEurekaServerContext.shutdown - Shutting down ...
+15-07-2026 00:16:14.541 [SpringApplicationShutdownHook] [-] INFO  discovery-service-c.n.e.DefaultEurekaServerContext.shutdown - Shut down
+15-07-2026 00:16:14.542 [SpringApplicationShutdownHook] [-] INFO  discovery-service-o.s.c.n.e.s.EurekaServerBootstrap.contextDestroyed - Eureka Service is now shutdown...
+15-07-2026 00:16:14.550 [SpringApplicationShutdownHook] [-] INFO  discovery-service-c.n.e.DefaultEurekaServerContext.shutdown - Shutting down ...
+15-07-2026 00:16:14.552 [SpringApplicationShutdownHook] [-] INFO  discovery-service-c.n.e.DefaultEurekaServerContext.shutdown - Shut down
+15-07-2026 00:16:14.576 [SpringApplicationShutdownHook] [-] INFO  discovery-service-c.netflix.discovery.DiscoveryClient.shutdown - Shutting down DiscoveryClient ...
+15-07-2026 00:16:14.577 [SpringApplicationShutdownHook] [-] INFO  discovery-service-c.netflix.discovery.DiscoveryClient.shutdown - Completed shut down of DiscoveryClient

@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: configServer
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/arpit123139/ecom-config-server
+          username: arpit123139
+          password: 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
+          default-label: main
+
+server:
+  port: 8888
+eureka:
+  client:
+    service-url:
+      defaultZone: http://discovery-service:8761/eureka
+
+
+
+
