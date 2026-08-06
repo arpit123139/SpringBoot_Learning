@@ -1,0 +1,27 @@
+version: "3.8"
+
+services:
+  product-db-service:
+    image: postgres
+    container_name: product-db-container
+    environment:
+      POSTGRES_DB: product-db
+      POSTGRES_USER: arpit
+      POSTGRES_PASSWORD: password
+    volumes:
+      - product-db-data:/var/lib/postgresql
+    networks:
+      - my-network
+  product-service:
+    image: localhost/my-project:1
+    container_name: product-container
+    ports:
+      - "8080:8080"
+    networks:
+      - my-network
+    depends_on:
+      - product-db-service
+volumes:
+  product-db-data:
+networks:
+  my-network:
